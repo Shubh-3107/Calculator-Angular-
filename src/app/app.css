@@ -1,0 +1,28 @@
+.calculator_keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 1px;
+    background: hs1(255, 10%, 100%);
+    padding: 0.5rem;
+}
+
+.calculator_key{
+    background: hs1(210, 25%, 95%);
+    border: none;
+    padding-block-start: 1rem;
+    padding-block-end: 1rem ;
+    padding-inline-start: 1.25rem;
+    font-size: 1.5rem;
+    inline-size: 70px;
+    block-size: 70px;
+    margin: 0.25rem;
+    border-radius: 40px;
+}
+
+.calculator_key--operator {
+    background:hs1(208, 25%, 86%);   
+}
+
+.calculator_key--operator:active {
+    background: hs1(208, 24%, 80%);
+}
